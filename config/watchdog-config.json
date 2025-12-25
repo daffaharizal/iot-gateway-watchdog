@@ -1,0 +1,31 @@
+{
+  "gateway": {
+    "name": "Plant Karawang 1",
+    "api_url": "http://localhost:7000/api/RuntimeEndpoints",
+    "timeout_ms": 5000,
+    "auth": {
+      "enabled": true,
+      "type": "bearer",
+      "token": "YOUR_AUTH_TOKEN_HERE"
+    }
+  },
+  "monitoring": {
+    "check_interval_seconds": 30,
+    "startup_delay_seconds": 10
+  },
+  "recovery": {
+    "enabled": true,
+    "restart_script_path": "C:\\IoTGateway\\restart-gateway.bat",
+    "wait_after_restart_seconds": 60
+  },
+  "telegram": {
+    "enabled": true,
+    "bot_token": "8555970922:AAEwCwINZ0tOVRhB-zQCTn_ar5CTuyn4fzU",
+    "chat_id": "814630588"
+  },
+  "logging": {
+    "enabled": true,
+    "file_path": "./logs/watchdog.log",
+    "console_output": true
+  }
+}
